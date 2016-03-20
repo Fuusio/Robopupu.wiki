@@ -1,5 +1,4 @@
 # Welcome to the Robopupu wiki!
 
-# Contents
-* [[Documentation]]
+Robopupu documentation is available at project's website: [Robopupu.com](http://robopupu.com)
 
